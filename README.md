@@ -21,3 +21,12 @@ With massive hype around heavy PC releases like *GTA VI* and large game repacks,
 3. Select the file or archive you want to scan.
 4. Check the report to verify if the file is safe and intact before running it.
 
+### 🚀 How to Run It (Using Notepad)
+There is nothing to install—just one HTML file. Follow these steps to run it on your PC:
+
+* **Step 1:** Open the **`QuickFS-Project`** folder above, click on **`quickfs.html`**, and click the **Copy raw file** icon (the two overlapping squares on the right) to copy all the code.
+* **Step 2:** Open **Notepad** on your laptop or PC.
+* **Step 3:** Paste the copied code into Notepad (`Ctrl + V`).
+* **Step 4:** Click **File** -> **Save As...**
+* **Step 5:** Name the file **`quickfs.html`**, change **Save as type** to **All Files (*.*)**, and click **Save**.
+* **Step 6:** Double-click your newly saved **`quickfs.html`** file—it will open 
